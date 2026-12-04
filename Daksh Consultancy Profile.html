@@ -1,0 +1,782 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Daksh Consultancy Profile</title>
+<link rel="icon" type="image/svg+xml" href="daksh-logo-white-dc.svg">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: grained warm ivory paper, fixed floating header boxes (Menu / logo / Theme / Contact), calm trust-first hero (headline beside an at-a-glance card with coverage, banks and a call button), scroll-darkening manifesto, indexed sections, cut-corner service cards, ticker rows, closing CTA and wordmark footer. Ink is deep navy-black, accent is magenta. */
+:root {
+  --paper: #F5F5F0;
+  --card: #EAEAE3;
+  --ink: #171D2B;
+  --mute: #595F6C;
+  --faint: #9A9E9C;
+  --line: #D4D4CC;
+  --accent: #D72D69;
+  --on-accent: #FFFFFF;
+  --grain-blend: multiply;
+  --grain-op: 0.08;
+  --display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #111520; --card: #1A2030; --ink: #F1F0E9; --mute: #9FA5B4; --faint: #555C6E; --line: #2B3347;
+    --accent: #FF6A95; --on-accent: #111520; --grain-blend: screen; --grain-op: 0.045; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #111520; --card: #1A2030; --ink: #F1F0E9; --mute: #9FA5B4; --faint: #555C6E; --line: #2B3347;
+  --accent: #FF6A95; --on-accent: #111520; --grain-blend: screen; --grain-op: 0.045; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--sans); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0; overflow-x: hidden;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: var(--paper); }
+body::after { content: ""; position: fixed; inset: 0; z-index: 90; pointer-events: none; opacity: var(--grain-op); mix-blend-mode: var(--grain-blend);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.4 -0.2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+h1, h2, h3, h4, p, ul, ol, blockquote { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.wrap { max-width: 1360px; margin: 0 auto; }
+.bleed { margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
+.disp { font-family: var(--display); font-weight: 400; text-transform: uppercase; line-height: 0.92; letter-spacing: 0.004em; }
+.out { color: transparent; -webkit-text-stroke: 2px var(--ink); }
+.label { font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute); }
+.cut { --c: 22px; clip-path: polygon(0 0, calc(100% - var(--c)) 0, 100% var(--c), 100% 100%, 0 100%); }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; gap: 10px; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; text-decoration: none; background: var(--ink); color: var(--paper); border: 0; padding: 14px 24px; cursor: pointer; transition: background-color .22s ease, color .22s ease; }
+.btn:hover { background: var(--accent); color: var(--on-accent); }
+.btn.acc { background: var(--accent); color: var(--on-accent); }
+.btn.acc:hover { background: var(--ink); color: var(--paper); }
+.btn.line { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn.line:hover { background: var(--ink); color: var(--paper); }
+
+/* header */
+.hdr { position: fixed; z-index: 80; left: 0; right: 0; top: env(safe-area-inset-top, 0px); padding: 14px max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; pointer-events: none; }
+.hdr > * { pointer-events: auto; }
+.hdr .menu { justify-self: start; display: inline-flex; align-items: center; gap: 10px; height: 44px; background: var(--ink); color: var(--paper); border: 0; font: inherit; font-weight: 600; font-size: 14px; letter-spacing: 0.02em; padding: 0 18px; cursor: pointer; transition: background-color .22s ease, color .22s ease; }
+.hdr .menu:hover { background: var(--accent); color: var(--on-accent); }
+.hdr .menu svg { display: block; flex: none; }
+.logo { justify-self: center; display: inline-flex; align-items: center; gap: 10px; height: 44px; background: var(--ink); color: var(--paper); text-decoration: none; padding: 0 16px 0 10px; font-family: var(--display); text-transform: uppercase; font-size: 16px; line-height: 0.95; letter-spacing: 0.03em; transition: background-color .22s ease, color .22s ease; }
+.logo-img { width: 28px; height: 28px; display: block; flex: none; }
+.logo:hover { background: var(--accent); color: var(--on-accent); }
+.hdr .hdr-r { justify-self: end; display: inline-flex; align-items: center; gap: 8px; }
+.theme-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; background: var(--paper); color: var(--ink); border: 0; box-shadow: inset 0 0 0 1.5px var(--ink); font: inherit; padding: 0; cursor: pointer; transition: background-color .22s ease, color .22s ease; }
+.theme-btn:hover { background: var(--ink); color: var(--paper); }
+.hdr .btn { height: 44px; padding: 0 18px; }
+.hdr .btn .btn-ico { display: none; }
+
+/* menu overlay */
+.ovl { position: fixed; inset: 0; z-index: 70; background: var(--ink); color: var(--paper); padding: 120px max(24px, env(safe-area-inset-left, 0px)) 40px; display: flex; flex-direction: column; justify-content: center; gap: 4px; overflow-y: auto; }
+.ovl a { font-family: var(--display); text-transform: uppercase; font-size: clamp(48px, 10vw, 120px); line-height: 1; text-decoration: none; display: flex; align-items: baseline; gap: 20px; width: fit-content; }
+.ovl a small { font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .1em; opacity: .6; }
+.ovl a:hover { color: var(--accent); }
+.ovl .foot { margin-top: 28px; font-size: 14px; opacity: .7; }
+
+[hidden] { display: none !important; }
+/* loader */
+#loader { position: fixed; inset: 0; z-index: 200; background: var(--paper); display: grid; place-items: center; transition: opacity .45s; }
+#loader.out-now { opacity: 0; pointer-events: none; }
+#loader .pct { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 22px); right: 24px; font-size: 14px; font-weight: 500; font-variant-numeric: tabular-nums; }
+#loader .txt { text-align: center; display: grid; gap: 6px; }
+#loader .txt span { font-size: 15px; font-weight: 500; }
+#loader .txt b { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(28px, 5vw, 44px); letter-spacing: .02em; min-height: 1.1em; }
+
+/* cursor */
+.dot { position: fixed; left: 0; top: 0; z-index: 150; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--accent); pointer-events: none; transition: width .2s, height .2s, margin .2s, background .2s; opacity: 0; }
+.dot.on { opacity: 1; }
+.dot.big { width: 54px; height: 54px; margin: -27px 0 0 -27px; background: color-mix(in srgb, var(--accent) 35%, transparent); }
+html.fine, html.fine a, html.fine button { cursor: none; }
+
+/* hero */
+.hero { padding-top: 112px; padding-bottom: 8px; display: flex; flex-direction: column; gap: 28px; }
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--mute); padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
+.meta span:first-child { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); }
+.meta b { font-weight: 600; color: var(--accent); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 40px 64px; align-items: start; padding-block: 28px 0; }
+.hero-copy { display: flex; flex-direction: column; align-items: flex-start; }
+.hero-title { font-size: clamp(40px, 5.4vw, 88px); line-height: 0.92; letter-spacing: 0.005em; }
+.hline { display: block; overflow: hidden; padding-bottom: 0.04em; margin-bottom: -0.04em; }
+.hline-in { display: block; will-change: transform, clip-path; }
+.hero-desc { margin-top: 28px; font-size: clamp(16px, 1.35vw, 19px); line-height: 1.55; max-width: 48ch; color: var(--mute); }
+.hero-desc b { color: var(--ink); font-weight: 600; }
+.hero .acts { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+
+.glance { background: var(--ink); color: var(--paper); padding: 30px 30px 28px; display: grid; gap: 24px; --c: 36px; }
+.glance .label { color: color-mix(in srgb, var(--paper) 62%, transparent); }
+.g-rows { margin: 0; display: grid; }
+.g-rows > div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 16px; padding-block: 13px; border-top: 1px solid color-mix(in srgb, var(--paper) 22%, transparent); align-items: baseline; }
+.g-rows dt { font-size: 13px; color: color-mix(in srgb, var(--paper) 62%, transparent); }
+.g-rows dd { margin: 0; font-size: 17px; font-weight: 500; }
+.g-block { display: grid; gap: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { font-size: 13px; font-weight: 500; padding: 6px 12px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--paper) 38%, transparent); }
+.chips li.more { box-shadow: none; color: color-mix(in srgb, var(--paper) 62%, transparent); padding-inline: 4px; }
+.g-call { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding-top: 4px; }
+.g-call span { font-size: 14px; color: color-mix(in srgb, var(--paper) 70%, transparent); }
+
+/* manifesto */
+.manifesto { margin-top: 120px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 4fr); gap: 24px; align-items: start; }
+.note { position: sticky; top: 96px; display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 500; }
+.note svg { flex: none; }
+.manifesto p { font-size: clamp(28px, 4.4vw, 62px); line-height: 1.1; font-weight: 500; letter-spacing: -0.025em; text-wrap: pretty; }
+html.js .w { color: var(--faint); transition: color .25s; }
+html.js .w.on { color: var(--ink); }
+
+/* stats */
+.stats { margin-top: 96px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+.stat { padding: 24px 20px 28px 0; }
+.stat + .stat { padding-left: 24px; border-left: 1px solid var(--line); }
+.stat b { display: block; font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(44px, 6vw, 92px); line-height: 0.95; font-variant-numeric: tabular-nums; }
+.stat span { display: block; margin-top: 12px; font-size: 14px; color: var(--mute); max-width: 26ch; }
+
+/* sections */
+section { padding-top: 144px; }
+.sec-top { display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--ink); font-size: 14px; font-weight: 500; }
+.sec-top span:first-child::before { content: "\2731"; margin-right: 12px; color: var(--accent); }
+.sec-h { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: 24px 64px; align-items: end; }
+.sec-h h2 { font-size: clamp(52px, 9vw, 140px); }
+.sec-h p { color: var(--mute); font-size: 18px; max-width: 38ch; padding-bottom: 8px; }
+
+/* services */
+.cards { margin-top: 64px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.card { background: var(--card); padding: 32px 28px 28px; display: flex; flex-direction: column; gap: 18px; transition: transform .25s; }
+.card:hover { transform: translateY(-4px); }
+.card .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; color: var(--mute); }
+.card h3 { font-size: clamp(30px, 3.2vw, 44px); }
+.card .sub { color: var(--mute); font-size: 15px; }
+.ticks li { position: relative; padding: 10px 0 10px 26px; border-top: 1px solid var(--line); font-size: 15px; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 1.25em; width: 12px; height: 2px; background: var(--accent); }
+.card.main { grid-column: 1 / -1; background: var(--ink); color: var(--paper); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 24px 72px; padding: 48px 44px; --c: 44px; }
+.card.main .top { grid-column: 1 / -1; color: color-mix(in srgb, var(--paper) 65%, transparent); }
+.card.main h3 { font-size: clamp(56px, 8vw, 120px); }
+.card.main .sub { color: color-mix(in srgb, var(--paper) 70%, transparent); font-size: 18px; max-width: 34ch; margin-top: 20px; }
+.card.main .ticks li { border-color: color-mix(in srgb, var(--paper) 22%, transparent); font-size: 16px; }
+.tag { background: var(--accent); color: var(--on-accent); font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; padding: 6px 12px; }
+.card.alt { background: transparent; box-shadow: inset 0 0 0 1.5px var(--ink); }
+
+/* process */
+.steps { margin-top: 64px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.step { background: var(--card); padding: 22px 20px 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 240px; --c: 20px; }
+.step b { font-family: var(--display); font-weight: 400; font-size: clamp(64px, 7vw, 104px); line-height: 0.85; color: var(--ink); }
+.step p { font-size: 17px; font-weight: 500; line-height: 1.25; }
+.step small { display: block; margin-top: 8px; font-size: 13px; color: var(--mute); font-weight: 400; }
+.step:last-child { background: var(--accent); color: var(--on-accent); }
+.step:last-child b { color: var(--on-accent); }
+.step:last-child small { color: color-mix(in srgb, var(--on-accent) 80%, transparent); }
+
+/* coverage */
+.zones { margin-top: 64px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.zone { padding: 36px 32px; min-height: 380px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; --c: 40px; }
+.zone.a { background: var(--accent); color: var(--on-accent); }
+.zone.b { background: var(--card); }
+.zone h3 { font-size: clamp(44px, 6vw, 92px); }
+.zone p { max-width: 36ch; font-size: 17px; }
+.zone .label { color: inherit; opacity: .8; }
+
+/* experience */
+.rows { margin-top: 64px; margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); overflow: hidden; border-block: 1px solid var(--ink); padding-block: 14px; display: grid; gap: 4px; }
+.track { display: flex; width: max-content; animation: slide 70s linear infinite; }
+.track.rev { animation-direction: reverse; animation-duration: 85s; }
+.track ul { display: flex; flex: none; }
+.track li { font-family: var(--display); text-transform: uppercase; font-size: clamp(40px, 6vw, 84px); line-height: 1.05; white-space: nowrap; padding-right: 36px; display: flex; align-items: center; gap: 36px; }
+.track li::after { content: "\2731"; font-family: var(--sans); font-size: .5em; color: var(--accent); }
+.track.rev li { color: transparent; -webkit-text-stroke: 1.5px var(--ink); }
+@keyframes slide { to { transform: translateX(-50%); } }
+.spec { margin-top: 96px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 4fr); gap: 24px; }
+.spec h3 { font-size: clamp(44px, 7.2vw, 112px); }
+.two { margin-top: 96px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 72px; }
+.two h3 { font-size: clamp(34px, 4vw, 56px); margin-bottom: 20px; }
+
+/* closing */
+.close-note { display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 500; margin-top: 40px; }
+.close h2 { margin-top: 28px; font-size: clamp(56px, 10.4vw, 160px); }
+.close .lede { margin-top: 36px; max-width: 58ch; font-size: 19px; color: var(--mute); }
+.contact { margin-top: 64px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px 64px; align-items: end; border-top: 1px solid var(--ink); padding-top: 32px; }
+.phone { font-family: var(--display); text-transform: uppercase; font-size: clamp(52px, 9vw, 140px); line-height: .95; text-decoration: none; display: block; width: fit-content; }
+.phone:hover { color: var(--accent); }
+.cl { display: grid; }
+.cl .item { padding-block: 16px; border-top: 1px solid var(--line); display: grid; gap: 6px; }
+.cl .item:last-child { border-bottom: 1px solid var(--line); }
+.cl .who { font-family: var(--display); text-transform: uppercase; font-size: 32px; line-height: 1; }
+.copyrow { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.val { font-size: 20px; font-weight: 500; overflow-wrap: anywhere; user-select: all; }
+.cp { font: inherit; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; background: var(--ink); color: var(--paper); border: 0; padding: 7px 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: background-color .2s ease, color .2s ease; }
+.cp:hover { background: var(--accent); color: var(--on-accent); }
+.cp.done { background: var(--accent); color: var(--on-accent); }
+.cp.wa { background: #1FA855; color: #FFFFFF; }
+.cp.wa:hover { background: #128C7E; color: #FFFFFF; }
+.btn.wa { background: #1FA855; color: #FFFFFF; }
+.btn.wa:hover { background: #128C7E; color: #FFFFFF; }
+.phone-acts { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* footer */
+footer { margin-top: 144px; padding-bottom: 28px; }
+.fgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 40px; border-top: 1px solid var(--ink); padding-top: 28px; }
+.fgrid h4 { margin-bottom: 12px; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
+.fgrid p, .fgrid li { font-size: 15px; line-height: 1.7; overflow-wrap: anywhere; }
+.word { margin-top: 56px; font-family: var(--display); text-transform: uppercase; font-size: 11.4vw; line-height: .86; white-space: nowrap; overflow: hidden; letter-spacing: -0.005em; }
+.legal { margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; font-size: 13px; color: var(--mute); }
+
+.top-btn { position: fixed; z-index: 75; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 56px; height: 56px; background: var(--ink); color: var(--paper); border: 0; cursor: pointer; display: grid; place-items: center; opacity: 0; pointer-events: none; transition: opacity .25s; }
+.top-btn.show { opacity: 1; pointer-events: auto; }
+.top-btn:hover { background: var(--accent); color: var(--on-accent); }
+
+@media (max-width: 960px) {
+  body { font-size: 16px; }
+  .out { -webkit-text-stroke-width: 1.5px; }
+  .hero { padding-top: 96px; }
+  .g-rows > div { grid-template-columns: 7rem minmax(0, 1fr); }
+  .glance { padding: 24px 20px; --c: 28px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-block: 0; }
+  .hero-title { font-size: clamp(44px, 12.2vw, 76px); }
+  .manifesto { grid-template-columns: minmax(0, 1fr); margin-top: 88px; }
+  .note { position: static; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 72px; }
+  .stat:nth-child(3) { padding-left: 0; border-left: 0; }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+  section { padding-top: 96px; }
+  .sec-h, .spec { grid-template-columns: minmax(0, 1fr); }
+  .cards, .zones, .two, .contact { grid-template-columns: minmax(0, 1fr); }
+  .card.main { grid-template-columns: minmax(0, 1fr); padding: 32px 24px; --c: 30px; }
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .step { min-height: 0; flex-direction: row; align-items: flex-end; gap: 20px; }
+  .step b { min-width: 1.1ch; }
+  .zone { min-height: 280px; }
+  .fgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hdr { padding: 10px 10px 0; display: flex; justify-content: space-between; align-items: center; }
+  .hdr .menu { height: 36px; padding: 0 10px; font-size: 12px; gap: 6px; }
+  .hdr .menu #menuTxt { display: none; }
+  .hdr .hdr-r { gap: 6px; flex-shrink: 0; }
+  .hdr .btn { width: 36px; height: 36px; padding: 0; justify-content: center; }
+  .hdr .btn .btn-txt { display: none; }
+  .hdr .btn .btn-ico { display: block; }
+  .theme-btn { width: 36px; height: 36px; padding: 0; flex-shrink: 0; }
+  .logo { position: absolute; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 10px); transform: translateX(-50%); height: 36px; font-size: 12px; padding: 0 8px 0 6px; gap: 5px; }
+  .logo-img { width: 20px; height: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track { animation: none; width: auto; }
+  .track ul { flex-wrap: wrap; }
+  .track ul[aria-hidden] { display: none; }
+  .rows { padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
+  html.js .w { transition: none; }
+}
+</style>
+
+<div id="loader" hidden aria-hidden="true"><div class="pct" id="ldp">0%</div><div class="txt"><span>Welcome to</span><b id="ldw">&nbsp;</b></div></div>
+<div class="dot" id="dot" aria-hidden="true"></div>
+
+<header class="hdr">
+  <button class="menu" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="ovl"><svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 1h18M0 6h18M0 11h18" stroke="currentColor" stroke-width="2"/></svg><span id="menuTxt">Menu</span></button>
+  <a class="logo" href="#top" data-go="top" aria-label="Daksh Consultancy, top of page"><img class="logo-img" src="daksh-logo-white-dc.svg" alt="" width="28" height="28"><span>Daksh<br>Consultancy</span></a>
+  <div class="hdr-r">
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch color theme"><svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+    <a class="btn acc" href="#contact" data-go="contact" aria-label="Contact"><svg class="btn-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="btn-txt">Contact <span aria-hidden="true">&#8599;</span></span></a>
+  </div>
+</header>
+
+<nav class="ovl" id="ovl" hidden aria-label="Sections">
+  <a href="#services" data-go="services"><small>02</small>Services</a>
+  <a href="#process" data-go="process"><small>03</small>NOI process</a>
+  <a href="#coverage" data-go="coverage"><small>04</small>Coverage</a>
+  <a href="#experience" data-go="experience"><small>05</small>Experience</a>
+  <a href="#contact" data-go="contact"><small>06</small>Contact</a>
+  <p class="foot">Mr. Nitin R. Kate &middot; 9222165917 &middot; dakshconsultancy1303@gmail.com</p>
+</nav>
+
+<main class="wrap" id="top">
+  <div class="hero">
+    <div class="meta"><span>Nalasopara East, Maharashtra</span><span>13+ years &middot; Banking &amp; property documentation</span></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1 class="disp hero-title">
+          <span class="hline"><span class="hline-in">Every document.</span></span>
+          <span class="hline"><span class="hline-in out">Every detail.</span></span>
+          <span class="hline"><span class="hline-in">Followed through.</span></span>
+        </h1>
+        <p class="hero-desc"><b>Notice of Intimation, stamp duty, mortgage registration and Sub-Registrar Office work</b> for banks, NBFCs and housing finance companies, from the first form to the registration receipt.</p>
+        <div class="acts">
+          <a class="btn acc cut" style="--c:12px" href="#services" data-go="services">Explore Services <span aria-hidden="true">&#8595;</span></a>
+          <a class="btn line" href="#contact" data-go="contact">Contact Us <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+      <aside class="glance cut" aria-label="At a glance">
+        <span class="label">At a glance</span>
+        <dl class="g-rows">
+          <div><dt>Online NOI</dt><dd>All over Maharashtra</dd></div>
+          <div><dt>Physical work</dt><dd>Mumbai, Thane, Palghar</dd></div>
+          <div><dt>Experience</dt><dd>13+ years with banks and NBFCs</dd></div>
+        </dl>
+        <div class="g-block">
+          <span class="label">Has worked with</span>
+          <ul class="chips"><li>Axis Bank</li><li>HDFC Bank</li><li>State Bank of India</li><li>ICICI Bank</li><li>Piramal Housing Finance</li><li>LIC Housing Finance</li><li class="more">+ 8 more</li></ul>
+        </div>
+        <div class="g-call">
+          <a class="btn acc cut" style="--c:12px" href="tel:+919222165917">Call 9222165917</a>
+          <span>Mr. Nitin R. Kate, Proprietor</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="manifesto">
+    <div class="note"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3v28M4.9 10l24.2 14M4.9 24L29.1 10" stroke="currentColor" stroke-width="3" fill="none"/></svg><span>Ready to empanel us?</span></div>
+    <p id="manifesto">Daksh Consultancy is a documentation desk for banks and housing lenders. Send us the file. We prepare the Notice of Intimation, generate the MTR-6 e-Challan, assist with stamp duty, register at the Sub-Registrar Office and follow through to the registration receipt and Index II. Thirteen years of it, online across Maharashtra and in person across Mumbai, Thane and Palghar.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>13+</b><span>years of banking documentation and registration work</span></div>
+    <div class="stat"><b>Online</b><span>Notice of Intimation across all of Maharashtra</span></div>
+    <div class="stat"><b>3</b><span>districts for physical work: Mumbai, Thane and Palghar</span></div>
+    <div class="stat"><b>5</b><span>service lines, from NOI to Sub-Registrar Office work</span></div>
+  </div>
+
+  <section id="services">
+    <div class="sec-top"><span>02 / 06</span><span>Services</span></div>
+    <div class="sec-h">
+      <h2 class="disp">Core banking <span class="out">services</span></h2>
+      <p>Our main focus is Notice of Intimation, mortgage documentation, stamp duty, registration of deeds and Sub-Registrar Office work.</p>
+    </div>
+    <div class="cards">
+      <article class="card main cut">
+        <div class="top"><span>A</span><span class="tag">Primary focus</span></div>
+        <div>
+          <h3 class="disp">Notice of Intimation</h3>
+          <p class="sub">Online across Maharashtra, for banks, NBFCs and financial institutions.</p>
+        </div>
+        <ul class="ticks">
+          <li>Preparation and processing of NOI applications</li>
+          <li>MTR-6 e-Challan generation and stamp duty payment assistance</li>
+          <li>Documentation and submission of the NOI</li>
+          <li>Assistance with registration formalities</li>
+          <li>Follow-up until the registration receipt and Index II</li>
+          <li>Acknowledgement and registered document records</li>
+        </ul>
+      </article>
+      <article class="card cut">
+        <div class="top"><span>B</span></div>
+        <h3 class="disp">Stamp duty &amp; e-Challan</h3>
+        <ul class="ticks">
+          <li>Stamp duty calculation and payment assistance</li>
+          <li>MTR-6 e-Challan generation</li>
+          <li>Stamp duty for mortgage transactions, agreements and deeds</li>
+          <li>Documentation for stamp duty compliance</li>
+          <li>Assistance with applicable registration charges</li>
+        </ul>
+      </article>
+      <article class="card cut">
+        <div class="top"><span>C</span></div>
+        <h3 class="disp">Registered mortgage &amp; MODT</h3>
+        <ul class="ticks">
+          <li>Registered mortgage documentation and execution at the Sub-Registrar Office</li>
+          <li>Mortgage deed preparation and registration coordination</li>
+          <li>Mortgage stamp duty and registration</li>
+          <li>Assistance with mortgage registration formalities</li>
+        </ul>
+      </article>
+      <article class="card cut">
+        <div class="top"><span>D</span></div>
+        <h3 class="disp">Deed drafting &amp; registration</h3>
+        <ul class="ticks">
+          <li>Sale deed, gift deed, release deed and mortgage deed</li>
+          <li>Agreement for sale</li>
+          <li>Will and power of attorney</li>
+          <li>Other property-related deeds and documents</li>
+        </ul>
+      </article>
+      <article class="card cut">
+        <div class="top"><span>E</span></div>
+        <h3 class="disp">Sub-Registrar Office services</h3>
+        <ul class="ticks">
+          <li>Registration of documents and deeds</li>
+          <li>Certified copies of registered documents</li>
+          <li>Public notice and no claim certificate</li>
+          <li>Document verification and coordination</li>
+          <li>Other Sub-Registrar Office assignments</li>
+        </ul>
+      </article>
+      <article class="card alt">
+        <div class="top"><span>Also</span><span class="label">Specialised</span></div>
+        <h3 class="disp">Death claim documentation</h3>
+        <p class="sub">An assignment we have handled for Piramal Housing Finance Ltd.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="sec-top"><span>03 / 06</span><span>NOI process</span></div>
+    <div class="sec-h">
+      <h2 class="disp">One file. <span class="out">One</span> point of follow-up.</h2>
+      <p>We stay on an NOI assignment from the first application to the final registration records.</p>
+    </div>
+    <ol class="steps">
+      <li class="step cut"><b>1</b><p>NOI application prepared and processed</p></li>
+      <li class="step cut"><b>2</b><p>MTR-6 e-Challan generated, stamp duty paid</p></li>
+      <li class="step cut"><b>3</b><p>Documents compiled, NOI submitted</p></li>
+      <li class="step cut"><b>4</b><p>Registration formalities completed</p></li>
+      <li class="step cut"><b>5</b><p>Registration receipt and Index II<small>Acknowledgement and registered records kept</small></p></li>
+    </ol>
+  </section>
+
+  <section id="coverage">
+    <div class="sec-top"><span>04 / 06</span><span>Coverage</span></div>
+    <div class="sec-h">
+      <h2 class="disp">Online statewide. <span class="out">In person</span> nearby.</h2>
+      <p>Online work can be taken from any branch in the state. Physical work is handled in the districts below.</p>
+    </div>
+    <div class="zones">
+      <div class="zone a cut"><span class="label">Online NOI</span><div><h3 class="disp">All over Maharashtra</h3><p style="margin-top:20px">Notice of Intimation processed online, with no restriction on the branch location.</p></div></div>
+      <div class="zone b cut"><span class="label">Physical, manual and paper-based</span><div><h3 class="disp">Mumbai, Thane, Palghar</h3><p style="margin-top:20px">Sub-Registrar Office visits, execution and registration in person.</p></div></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-top"><span>05 / 06</span><span>Experience</span></div>
+    <div class="sec-h">
+      <h2 class="disp">Thirteen years with <span class="out">banks</span> and lenders</h2>
+      <p>Freelance NOI, banking documentation and registration work for banks, NBFCs and housing finance companies, including:</p>
+    </div>
+    <div class="rows" aria-label="Institutions we have worked with">
+      <div class="track"><ul>
+        <li>Axis Bank</li><li>HDFC Bank</li><li>State Bank of India</li><li>ICICI Bank</li><li>IndusInd Bank</li><li>Dhanlaxmi Bank</li><li>Motilal Oswal Home Finance</li>
+      </ul></div>
+      <div class="track rev"><ul>
+        <li>GIC Housing Finance</li><li>LIC Housing Finance</li><li>Hinduja Finance</li><li>Poonawalla Finance</li><li>Piramal Housing Finance</li><li>Roha Finance</li><li>Aditya Birla Housing Finance</li>
+      </ul></div>
+    </div>
+    <div class="spec">
+      <span class="label" style="padding-top:12px">Specialised assignment</span>
+      <h3 class="disp">Death claim documentation for <span class="out">Piramal</span> Housing Finance Ltd.</h3>
+    </div>
+    <div class="two">
+      <div>
+        <h3 class="disp">Work we have handled</h3>
+        <ul class="ticks">
+          <li>Notice of Intimation processing</li>
+          <li>Mortgage registration</li>
+          <li>MTR-6 e-Challan processing</li>
+          <li>Stamp duty and registration work</li>
+          <li>Property documentation and certified copies</li>
+          <li>Sub-Registrar Office coordination</li>
+          <li>Death claim documentation</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="disp">Our service commitment</h3>
+        <ul class="ticks">
+          <li>Timely completion of assigned work</li>
+          <li>Proper documentation and procedural compliance</li>
+          <li>Coordination with bank officials and Sub-Registrar Offices</li>
+          <li>Regular assignment updates</li>
+          <li>Confidential handling of bank and customer documents</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="close">
+    <div class="sec-top"><span>06 / 06</span><span>Contact</span></div>
+    <h2 class="disp">We would be glad to <span class="out">associate</span> with your organisation.</h2>
+    <p class="lede">Kindly consider our profile for empanelment and future assignments in banking documentation, mortgage registration, Notice of Intimation, MTR-6 e-Challan and property registration. Thank you for your time and consideration.</p>
+    <div class="contact">
+      <div>
+        <span class="label">Call Mr. Nitin R. Kate</span>
+        <a class="phone" href="tel:+919222165917">9222165917</a>
+        <div class="phone-acts">
+          <a class="btn wa cut" style="--c:10px" href="https://wa.me/919222165917" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+      <div class="cl">
+        <div class="item"><span class="label">Proprietor</span><span class="who">Mr. Nitin R. Kate</span></div>
+        <div class="item"><span class="label">Email</span><div class="copyrow"><a class="val" href="mailto:dakshconsultancy1303@gmail.com">dakshconsultancy1303@gmail.com</a><button class="cp" type="button" data-copy="dakshconsultancy1303@gmail.com">Copy</button></div></div>
+        <div class="item"><span class="label">Mobile</span><div class="copyrow"><span class="val">9222165917</span><button class="cp" type="button" data-copy="9222165917">Copy</button><a class="cp wa" href="https://wa.me/919222165917" target="_blank" rel="noopener noreferrer">WhatsApp &#8599;</a></div></div>
+        <div class="item"><span class="label">Office &amp; Maps</span><div class="copyrow"><span class="val">B-6, Vishnu Darshan CHSL, Radha Nagar, Nalasopara East &ndash; 401209</span><a class="cp" href="https://maps.google.com/?q=B-6,+Vishnu+Darshan+CHSL,+Radha+Nagar,+Nalasopara+East+401209,+Maharashtra" target="_blank" rel="noopener noreferrer">Open Maps &#8599;</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="fgrid">
+      <div><h4>Visit</h4><p>B-6, Vishnu Darshan CHSL,<br>Radha Nagar, Nalasopara East &ndash; 401209,<br>Maharashtra</p></div>
+      <div><h4>Services</h4><ul><li>Notice of Intimation</li><li>Stamp duty &amp; e-Challan</li><li>Registered mortgage</li><li>Deed registration</li></ul></div>
+      <div><h4>Coverage</h4><ul><li>Online: all Maharashtra</li><li>Physical: Mumbai</li><li>Physical: Thane</li><li>Physical: Palghar</li></ul></div>
+      <div><h4>Contact</h4><p>Mr. Nitin R. Kate<br>9222165917<br>dakshconsultancy1303@gmail.com</p></div>
+    </div>
+    <div class="word" aria-hidden="true">Daksh Consultancy</div>
+    <div class="legal"><span>Daksh Consultancy &middot; Banking &amp; property documentation services</span><span>Proprietor: Mr. Nitin R. Kate</span></div>
+  </footer>
+</main>
+
+<button class="top-btn" id="toTop" type="button" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M4 9l6-6 6 6" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+(function () {
+  if (window.__dakshInit) return;
+  window.__dakshInit = true;
+
+  var root = document.documentElement;
+  /* theme switcher (defaults to light paper texture) */
+  var tb = document.getElementById('themeBtn'), ti = document.getElementById('themeIcon');
+  var moonSvg = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+  var sunSvg = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>';
+  function applyTheme(t) {
+    root.setAttribute('data-theme', t);
+    if (ti) ti.innerHTML = t === 'dark' ? sunSvg : moonSvg;
+    if (tb) tb.setAttribute('aria-label', t === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+  }
+  var savedTheme = null;
+  try { savedTheme = localStorage.getItem('daksh-theme'); } catch (e) {}
+  applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
+  if (tb) {
+    tb.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem('daksh-theme', next); } catch (e) {}
+    });
+  }
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var gsapReady = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+  var heroEntered = false;
+  var heroTl = null;
+  root.classList.add('js');
+
+  /* loader */
+  var ld = document.getElementById('loader');
+  function triggerHero() {
+    if (heroEntered) return;
+    heroEntered = true;
+    if (heroTl && !reduce) heroTl.play(0);
+  }
+  function endLoader() {
+    if (!ld || ld.dataset.done) { triggerHero(); return; }
+    ld.dataset.done = 1;
+    ld.classList.add('out-now');
+    triggerHero();
+    setTimeout(function () { ld.hidden = true; }, 450);
+  }
+  if (ld && !reduce) {
+    ld.hidden = false;
+    var word = 'DAKSH CONSULTANCY', pc = document.getElementById('ldp'), lw = document.getElementById('ldw'), chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', t0 = Date.now(), dur = 950;
+    var iv = setInterval(function () {
+      var p = Math.min(1, (Date.now() - t0) / dur), n = Math.floor(p * word.length), s = '';
+      for (var i = 0; i < word.length; i++) s += (i < n || word[i] === ' ') ? word[i] : chars[Math.floor(Math.random() * 26)];
+      lw.textContent = s; pc.textContent = Math.round(p * 100) + '%';
+      if (p >= 1) { clearInterval(iv); setTimeout(endLoader, 120); }
+    }, 35);
+    setTimeout(endLoader, 2000);
+  }
+
+  /* menu */
+  var mb = document.getElementById('menuBtn'), ov = document.getElementById('ovl'), mt = document.getElementById('menuTxt');
+  function setMenu(open) { ov.hidden = !open; mb.setAttribute('aria-expanded', open ? 'true' : 'false'); mt.textContent = open ? 'Close' : 'Menu'; }
+  mb.addEventListener('click', function () { setMenu(ov.hidden); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+  /* anchors (scripted scroll, since hash links can misbehave in the viewer frame) */
+  function go(id) {
+    setMenu(false);
+    var el = id === 'top' ? document.body : document.getElementById(id);
+    if (!el) return;
+    var y = id === 'top' ? 0 : el.getBoundingClientRect().top + window.pageYOffset - 70;
+    window.scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
+  }
+  document.querySelectorAll('[data-go]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); go(a.getAttribute('data-go')); });
+  });
+  var tt = document.getElementById('toTop');
+  tt.addEventListener('click', function () { go('top'); });
+
+  /* marquee rows: duplicate for a seamless loop */
+  document.querySelectorAll('.track').forEach(function (t) {
+    var ul = t.querySelector('ul'), c = ul.cloneNode(true); c.setAttribute('aria-hidden', 'true'); t.appendChild(c);
+  });
+
+  /* manifesto: split into words */
+  var mp = document.getElementById('manifesto'), words = [];
+  if (mp) {
+    var txt = mp.textContent.trim().split(/\s+/);
+    mp.textContent = '';
+    txt.forEach(function (w, i) {
+      var s = document.createElement('span'); s.className = 'w'; s.textContent = w; mp.appendChild(s);
+      if (i < txt.length - 1) mp.appendChild(document.createTextNode(' '));
+      words.push(s);
+    });
+  }
+
+  function updateManifesto(progress) {
+    var n = Math.round(Math.max(0, Math.min(1, progress)) * words.length);
+    for (var i = 0; i < words.length; i++) words[i].classList.toggle('on', i < n);
+  }
+
+  function onScroll() {
+    tt.classList.toggle('show', window.pageYOffset > 700);
+    if (gsapReady && !reduce) return;
+    if (!mp) return;
+    var r = mp.getBoundingClientRect(), vh = window.innerHeight;
+    var p = (vh * 0.8 - r.top) / (r.height + vh * 0.25);
+    updateManifesto(p);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* custom cursor dot (desktop fine pointer) */
+  var dot = document.getElementById('dot');
+  if (fine && !reduce && dot) {
+    root.classList.add('fine');
+    window.addEventListener('mousemove', function (e) {
+      dot.classList.add('on');
+      dot.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+      var big = e.target.closest && e.target.closest('a,button');
+      dot.classList.toggle('big', !!big);
+    }, { passive: true });
+    document.addEventListener('mouseleave', function () { dot.classList.remove('on'); });
+  }
+
+  /* GSAP + ScrollTrigger animations */
+  if (gsapReady && !reduce) {
+    gsap.registerPlugin(ScrollTrigger);
+
+    var ctx = gsap.context(function () {
+
+      /* 1. Coordinated hero entrance timeline */
+      heroTl = gsap.timeline({
+        paused: true,
+        defaults: { ease: 'power3.out' },
+        onComplete: function () {
+          ScrollTrigger.refresh();
+        }
+      });
+
+      heroTl
+        .from('.hdr > *', { y: -16, opacity: 0, duration: 0.48, stagger: 0.06, clearProps: 'transform,opacity' })
+        .from('.hero .meta', { y: 12, opacity: 0, duration: 0.42, clearProps: 'transform,opacity' }, '-=0.28')
+        .from('.hero-title .hline-in', {
+          yPercent: 105,
+          clipPath: 'inset(0 0 100% 0)',
+          duration: 0.72,
+          stagger: 0.09,
+          ease: 'power4.out',
+          clearProps: 'transform,clipPath'
+        }, '-=0.22')
+        .from(['.hero-desc', '.hero .acts .btn'], {
+          y: 18,
+          opacity: 0,
+          duration: 0.5,
+          stagger: 0.08,
+          clearProps: 'transform,opacity'
+        }, '-=0.38')
+        .from('.glance', { y: 24, opacity: 0, duration: 0.6, clearProps: 'transform,opacity' }, '-=0.4');
+
+      /* 4. Manifesto word-reveal via ScrollTrigger */
+      if (mp && words.length) {
+        ScrollTrigger.create({
+          trigger: mp,
+          start: 'top 82%',
+          end: 'bottom 45%',
+          scrub: true,
+          onUpdate: function (self) { updateManifesto(self.progress); }
+        });
+      }
+
+      /* 5. Statistics reveal & count-up */
+      var statItems = gsap.utils.toArray('.stats .stat');
+      if (statItems.length) {
+        gsap.from(statItems, {
+          y: 22,
+          opacity: 0,
+          duration: 0.55,
+          stagger: 0.08,
+          ease: 'power3.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: { trigger: '.stats', start: 'top 86%', once: true }
+        });
+        statItems.forEach(function (st) {
+          var b = st.querySelector('b');
+          if (!b) return;
+          var raw = b.textContent.trim();
+          var match = raw.match(/^(\d+)(\+?)$/);
+          if (!match) return;
+          var target = parseInt(match[1], 10);
+          var suffix = match[2] || '';
+          var obj = { val: 0 };
+          gsap.to(obj, {
+            val: target,
+            duration: 1.0,
+            ease: 'power2.out',
+            scrollTrigger: { trigger: '.stats', start: 'top 86%', once: true },
+            onUpdate: function () { b.textContent = Math.round(obj.val) + suffix; }
+          });
+        });
+      }
+
+      /* 6. Section headings and content reveals */
+      gsap.utils.toArray('section').forEach(function (sec) {
+        var top = sec.querySelector('.sec-top');
+        var head = sec.querySelector('.sec-h');
+        if (top) {
+          gsap.from(top, {
+            y: 14, opacity: 0, duration: 0.45, ease: 'power3.out', clearProps: 'transform,opacity',
+            scrollTrigger: { trigger: top, start: 'top 88%', once: true }
+          });
+        }
+        if (head) {
+          gsap.from(head.children, {
+            y: 24, opacity: 0, duration: 0.6, stagger: 0.08, ease: 'power3.out', clearProps: 'transform,opacity',
+            scrollTrigger: { trigger: head, start: 'top 86%', once: true }
+          });
+        }
+      });
+
+      var revealGroups = ['.cards .card', '.steps .step', '.zones .zone', '.two > div', 'footer .fgrid > div'];
+      revealGroups.forEach(function (sel) {
+        var els = gsap.utils.toArray(sel);
+        if (!els.length) return;
+        gsap.from(els, {
+          y: 24, opacity: 0, duration: 0.55, stagger: 0.07, ease: 'power3.out', clearProps: 'transform,opacity',
+          scrollTrigger: { trigger: els[0].parentElement, start: 'top 85%', once: true }
+        });
+      });
+
+      gsap.utils.toArray('.spec, .close h2, .close .lede, .contact').forEach(function (el) {
+        gsap.from(el, {
+          y: 24, opacity: 0, duration: 0.6, ease: 'power3.out', clearProps: 'transform,opacity',
+          scrollTrigger: { trigger: el, start: 'top 86%', once: true }
+        });
+      });
+    });
+
+    window.addEventListener('pagehide', function () { ctx.revert(); });
+    if (!ld || ld.hidden) triggerHero();
+  } else {
+    if (reduce) updateManifesto(1);
+  }
+
+  /* copy buttons */
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = b.getAttribute('data-copy'), old = b.textContent;
+      function ok() { b.textContent = 'Copied'; b.classList.add('done'); setTimeout(function () { b.textContent = old; b.classList.remove('done'); }, 1400); }
+      function fb() { try { var r = document.createRange(); r.selectNodeContents(b.previousElementSibling); var s = getSelection(); s.removeAllRanges(); s.addRange(r); } catch (e) {} }
+      try { navigator.clipboard.writeText(t).then(ok, fb); } catch (e) { fb(); }
+    });
+  });
+})();
+</script>
+
+</body></html>
